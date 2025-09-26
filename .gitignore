@@ -1,0 +1,32 @@
+# Quarto related files
+/.quarto/
+/env/
+*_cache/
+*_files/
+_freeze/
+outputs/
+
+# Temporary files
+contents/[0-9]*.qmd
+
+# Word related files
+~$*.doc*
+Backup of *.doc*
+
+# Chinese folders
+[一-龥]*/
+
+# Generated files
+/*.docx
+/*.pdf
+/*.tex
+/*.html
+
+# Plist fils by Ulysses
+*.plist
+.Ulysses-ActivityHistory/
+
+# symbolic link of Obsidian configuration
+.obsidian
+
+**/*.quarto_ipynb
